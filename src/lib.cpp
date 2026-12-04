@@ -2,4 +2,4 @@
 
 #include <mc_control/mc_controller.h>
 
-CONTROLLER_CONSTRUCTOR("ForceRLController", ForceRLController)
+CONTROLLER_CONSTRUCTOR("ForceRLController", ForceRLController) 

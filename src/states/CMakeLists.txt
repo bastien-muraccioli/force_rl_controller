@@ -1,3 +1,8 @@
-add_fsm_state_simple(ForceRLController_Initial)
+add_fsm_state_simple(RL_QP_ForceTask)
+add_fsm_state_simple(Posture_ForceTask)
+add_fsm_state_simple(Posture_FDTask_Pos)
+add_fsm_state_simple(PureRL)
+add_fsm_state_simple(RL_QP_AccEETask)
+add_fsm_state_simple(Posture_AccEETask)
 
 add_fsm_data_directory(data)
